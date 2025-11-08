@@ -1,0 +1,14 @@
+{
+	"fmt": {
+		"options": {
+			"indentWidth": 4,
+			"useTabs": true
+		}
+	},
+	"tasks": {
+		"build": "deno run --allow-run --allow-read --allow-write build.ts build",
+		"clean": "deno run --allow-run --allow-read --allow-write build.ts clean"
+	},
+	"imports": {
+	}
+}
